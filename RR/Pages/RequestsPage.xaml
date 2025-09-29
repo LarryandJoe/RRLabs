@@ -1,0 +1,16 @@
+<Page x:Class="RR.Pages.RequestsPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Заявки">
+    <Grid>
+        <DataGrid x:Name="RequestsDataGrid" AutoGenerateColumns="True" Margin="10,10,10,60"/>
+        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left" VerticalAlignment="Bottom" Margin="10,0,0,10">
+            <Button Content="Добавить" Name="AddButton" Width="80" Margin="0,0,10,0"/>
+            <Button Content="Удалить" Name="DeleteButton" Width="80" Margin="0,0,10,0"/>
+            <Button Content="Изменить" Name="EditButton" Width="80" Margin="0,0,10,0"/>
+            <Button Content="Назад" Name="BackButton" Width="80" Margin="0,0,10,0"/>
+            <TextBox x:Name="SearchBox" Width="120" Margin="0,0,10,0"/>
+            <Button Content="Поиск" Name="SearchButton" Width="80"/>
+        </StackPanel>
+    </Grid>
+</Page> 

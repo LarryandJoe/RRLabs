@@ -1,0 +1,91 @@
+<Page x:Class="RR.Pages.MenuPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Меню"
+      Background="{StaticResource BackgroundColor}">
+    <Grid>
+        <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Width="500">
+            <TextBlock Text="ПАО 'Ростелеком'" 
+                       FontSize="32" 
+                       FontWeight="Bold" 
+                       TextAlignment="Center" 
+                       Margin="0,0,0,30"
+                       Foreground="{StaticResource PrimaryColor}"/>
+            
+            <Grid Margin="0,0,0,15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Button Content="Пользователи" 
+                        Name="UsersButton" 
+                        Height="45" 
+                        Grid.Column="0"
+                        FontSize="16"/>
+                <Button Content="📊" 
+                        Name="ExportUsersButton" 
+                        Height="45" 
+                        Width="45" 
+                        Margin="10,0,0,0" 
+                        Grid.Column="1" 
+                        ToolTip="Экспорт в Excel"
+                        FontSize="16"/>
+            </Grid>
+
+            <Grid Margin="0,0,0,15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Button Content="Клиенты" 
+                        Name="ClientsButton" 
+                        Height="45" 
+                        Grid.Column="0"
+                        FontSize="16"/>
+                <Button Content="📊" 
+                        Name="ExportClientsButton" 
+                        Height="45" 
+                        Width="45" 
+                        Margin="10,0,0,0" 
+                        Grid.Column="1" 
+                        ToolTip="Экспорт в Excel"
+                        FontSize="16"/>
+            </Grid>
+
+            <Grid Margin="0,0,0,15">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <Button Content="Заявки" 
+                        Name="RequestsButton" 
+                        Height="45" 
+                        Grid.Column="0"
+                        FontSize="16"/>
+                <Button Content="📊" 
+                        Name="ExportRequestsButton" 
+                        Height="45" 
+                        Width="45" 
+                        Margin="10,0,0,0" 
+                        Grid.Column="1" 
+                        ToolTip="Экспорт в Excel"
+                        FontSize="16"/>
+            </Grid>
+
+            <Button Content="Статистика пользователей" 
+                    Name="UserStatsButton" 
+                    Height="45" 
+                    Margin="0,0,0,15"
+                    FontSize="16"/>
+            <Button Content="Расчеты" 
+                    Name="CalculationsButton" 
+                    Height="45" 
+                    Margin="0,0,0,15"
+                    FontSize="16"/>
+            <Button Content="Отчеты" 
+                    Name="ReportsButton" 
+                    Height="45"
+                    FontSize="16"/>
+        </StackPanel>
+    </Grid>
+</Page> 
